@@ -1,6 +1,6 @@
 cask "second-brain" do
-  version "0.9.1"
-  sha256 "163c9237c2406eb1fdd6fc40140ed49e3fc357b53fc2f3279744fe1363674fe2"
+  version "0.9.2"
+  sha256 "f2e83035a57af98d27ce45f45fc21cf07aa2a754d6394b5760ce2643fe3c51c7"
 
   url "https://github.com/heapworks-in/second-brain/releases/download/desktop-v#{version}/Second.Brain_#{version}_aarch64.dmg"
   name "Second Brain"
@@ -56,8 +56,7 @@ cask "second-brain" do
       ~/Library/Application Support/second-brain/bin/sb-activity
 
     ~/Library is hidden in Finder, so press Cmd-Shift-G in the file dialog and paste the path.
-    An update replaces that binary and macOS pins the grant to the exact one it was given, so
-    after upgrading, remove the sb-activity entry and add it again -- toggling it off and on
-    reuses the stale entry. Settings > Slack shows whether the grant is live.
+    You only have to do this once: the helper is signed by identity rather than by checksum, so
+    the grant survives an update. Settings > Slack shows whether it is live.
   EOS
 end
