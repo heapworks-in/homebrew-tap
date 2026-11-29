@@ -1,6 +1,6 @@
 cask "margin" do
-  version "0.16.0"
-  sha256 "4e88b504799cbb0669a136c1648beb4502f0feb73b58019f307784da90f0b271"
+  version "0.17.0"
+  sha256 "619894b29cffea7ba4cc454fb6dff37c15c9840991163c78cc5e51eadb3ebb8a"
 
   url "https://github.com/heapworks-in/margin/releases/download/v#{version}/Margin_#{version}_aarch64.dmg"
   name "Margin"
