@@ -1,6 +1,6 @@
 cask "second-brain" do
-  version "0.9.2"
-  sha256 "f2e83035a57af98d27ce45f45fc21cf07aa2a754d6394b5760ce2643fe3c51c7"
+  version "0.10.0"
+  sha256 "ab9bde1b3a1c2e2aaa5fb9e513f6aa5fd598556463197a0ed8ad3fbd8f3afd77"
 
   url "https://github.com/heapworks-in/second-brain/releases/download/desktop-v#{version}/Second.Brain_#{version}_aarch64.dmg"
   name "Second Brain"
